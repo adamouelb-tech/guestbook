@@ -5399,6 +5399,16 @@
         "code",
         "tutorial"
       ]
+    },
+    {
+      "login": "adamouelb-tech",
+      "name": "Adam Ouali El Barai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/299252560?v=4",
+      "profile": "https://github.com/adamouelb-tech",
+      "contributions": [
+        "code",
+        "tool"
+      ]
     }
   ],
   "contributorsPerLine": 7,
